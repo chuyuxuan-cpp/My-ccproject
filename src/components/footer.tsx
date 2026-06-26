@@ -95,7 +95,7 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Claude Code Intro. 本网站仅为介绍用途，与 Anthropic 官方无关。
           </p>
           <a
-            href="https://github.com/anthropics/claude-code"
+            href="https://github.com/chuyuxuan-cpp/My-ccproject"
             target="_blank"
             rel="noopener noreferrer"
             className="text-muted-foreground hover:text-foreground transition-colors"

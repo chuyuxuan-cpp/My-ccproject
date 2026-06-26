@@ -3,13 +3,11 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
-import { BookOpen, Frame, Rocket, CreditCard, Download, Menu, X } from "lucide-react";
+import { Frame, CreditCard, Download, Menu, X } from "lucide-react";
 import { useState } from "react";
 
 const navItems = [
   { href: "/", label: "首页", icon: null },
-  { href: "/features", label: "功能", icon: BookOpen },
-  { href: "/getting-started", label: "快速开始", icon: Rocket },
   { href: "/pricing", label: "定价", icon: CreditCard },
   { href: "/docs", label: "文档", icon: Frame },
   { href: "/download", label: "下载", icon: Download },
